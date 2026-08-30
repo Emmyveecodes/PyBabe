@@ -1,0 +1,169 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-badge">✨ Your Python Bestie ✨</div>
+        <h1 class="hero-title">
+            Learn Python
+            <span class="gradient-text">the Fun Way</span>
+        </h1>
+        <p class="hero-subtitle">
+            Got Python questions? PyBabe is here to help! Ask anything about Python and coding —
+            get friendly, beginner-friendly answers with code examples 💕
+        </p>
+        <div class="hero-cta">
+            <a href="/ask" class="btn btn-primary btn-glow">
+                <span>Ask PyBabe</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+            <a href="#community" class="btn btn-ghost">Join Community 💕</a>
+        </div>
+        <!-- Floating code snippet preview -->
+        <div class="hero-code-float">
+            <div class="code-window">
+                <div class="code-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <pre><code><span class="kw">print</span>(<span class="str">"Hello, World! 🌸"</span>)</code></pre>
+            </div>
+        </div>
+    </div>
+    <!-- Decorative elements -->
+    <div class="hero-deco deco-1">🐍</div>
+    <div class="hero-deco deco-2">💻</div>
+    <div class="hero-deco deco-3">✨</div>
+    <div class="hero-deco deco-4">🌸</div>
+</section>
+
+<!-- Features Section -->
+<section class="features" id="features">
+    <div class="section-container">
+        <h2 class="section-title">Why You'll <span class="gradient-text">Love</span> PyBabe</h2>
+        <div class="features-grid">
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">💬</div>
+                <h3>Ask Anything Python</h3>
+                <p>From "Hello World" to functions, loops, and beyond — no question is too basic!</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">🤖</div>
+                <h3>AI-Powered Answers</h3>
+                <p>Get instant, friendly explanations with copy-paste code examples every time.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">🎯</div>
+                <h3>Beginner Friendly</h3>
+                <p>PyBabe explains things simply — no confusing jargon, just clear guidance.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">🌙</div>
+                <h3>Dark & Light Mode</h3>
+                <p>Code in style with beautiful themes that are easy on your eyes, day or night.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">📱</div>
+                <h3>Works Everywhere</h3>
+                <p>Ask questions from your phone, tablet, or laptop — PyBabe travels with you!</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">🔒</div>
+                <h3>Safe & Private</h3>
+                <p>Your questions are secure. We never store personal data or share your info.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Example Questions Section -->
+<section class="examples">
+    <div class="section-container">
+        <h2 class="section-title">Try <span class="gradient-text">Asking</span> These</h2>
+        <div class="examples-grid">
+            <a href="/ask" class="example-card" data-animate onclick="localStorage.setItem('prefill', 'How do I create a list in Python?')">
+                <span class="example-icon">📋</span>
+                <span class="example-text">How do I create a list in Python?</span>
+            </a>
+            <a href="/ask" class="example-card" data-animate onclick="localStorage.setItem('prefill', 'What are functions and how do I use them?')">
+                <span class="example-icon">⚡</span>
+                <span class="example-text">What are functions and how do I use them?</span>
+            </a>
+            <a href="/ask" class="example-card" data-animate onclick="localStorage.setItem('prefill', 'Explain for loops like Im 10')">
+                <span class="example-icon">🔄</span>
+                <span class="example-text">Explain for loops like I'm 10</span>
+            </a>
+            <a href="/ask" class="example-card" data-animate onclick="localStorage.setItem('prefill', 'How do I read a file in Python?')">
+                <span class="example-icon">📖</span>
+                <span class="example-text">How do I read a file in Python?</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Community Section -->
+<section class="community-section" id="community">
+    <div class="section-container">
+        <div class="community-wrapper" data-animate>
+            <!-- Glowing background orb -->
+            <div class="community-orb"></div>
+
+            <div class="community-content">
+                <div class="community-badge">🌍 Join Our Community</div>
+                <h2 class="community-title">
+                    Her First Line of Code
+                </h2>
+                <p class="community-subtitle">
+                    A safe, supportive space for girls learning to code. Get help, share wins, and grow together! 💕
+                </p>
+
+                <div class="community-links">
+                    <a href="https://chat.whatsapp.com/J8kNupHggHb9RakKp88h0Z?s=cl&p=i&mlu=4" target="_blank" rel="noopener noreferrer" class="community-card whatsapp-card">
+                        <div class="community-card-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </div>
+                        <div class="community-card-info">
+                            <span class="community-card-label">WhatsApp Group</span>
+                            <span class="community-card-name">Her First Line of Code</span>
+                            <span class="community-card-handle">Shecodes_01</span>
+                        </div>
+                        <div class="community-card-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                        </div>
+                    </a>
+
+                    <a href="https://youtube.com/@shecodes_01?si=JIjnOdGu0OB3dkC3" target="_blank" rel="noopener noreferrer" class="community-card youtube-card">
+                        <div class="community-card-icon yt-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </div>
+                        <div class="community-card-info">
+                            <span class="community-card-label">YouTube Channel</span>
+                            <span class="community-card-name">She Codes</span>
+                            <span class="community-card-handle">@shecodes_01</span>
+                        </div>
+                        <div class="community-card-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                        </div>
+                    </a>
+                </div>
+
+                <p class="community-cta-text">Join 100+ girls already learning together!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="section-container">
+        <div class="cta-card">
+            <h2>Ready to Start Coding? 💕</h2>
+            <p>Jump in and ask PyBabe your first Python question!</p>
+            <a href="/ask" class="btn btn-primary btn-glow">Start Learning Now ✨</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
